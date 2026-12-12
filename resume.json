@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "schema": "https://jsonresume.org/schema/"
+  },
+  "basics": {
+    "name": "Mohammed Asif",
+    "label": "Senior Technical Writer",
+    "email": "mailtoasifg@gmail.com",
+    "phone": "+91-9902684564",
+    "summary": "Senior Technical Writer and Content Engineering professional with 8+ years of experience developing customer-facing and internal documentation for complex enterprise software, SaaS, financial technology, and industrial automation products. Skilled in structured authoring, XML/DITA, modular content, single-sourcing, information architecture, content reuse, and documentation lifecycle management. Experienced in AI-assisted documentation using Microsoft Copilot, with knowledge of Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG). Proven track record of streamlining documentation workflows through MadCap Flare, Jira, TeamCity (CI/CD), Excel-based automation, and GitHub-based docs-as-code workflows.",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "mohammedasif-blr",
+        "url": "https://www.linkedin.com/in/mohammedasif-blr"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "FIS Global Solutions",
+      "position": "Senior Technical Writer",
+      "startDate": "2020-11",
+      "endDate": "2026-07",
+      "highlights": [
+        "Redesigned the release-notes generation process by integrating build-team-authored Jira templates, eliminating extensive manual documentation effort across approximately 45 Scrum teams",
+        "Designed an Excel macro that removed unnecessary API changes from release notes, saving more than four hours per release",
+        "Led peer reviews and managed monthly documentation releases in collaboration with Engineering, Product Management, QA, and Agile Scrum teams",
+        "Used Microsoft Copilot to generate initial drafts of release notes and user guides, then reviewed and refined them for technical accuracy and consistency"
+      ]
+    },
+    {
+      "name": "Expleo Group",
+      "position": "Senior Engineer (Graphics and Writing)",
+      "startDate": "2015-07",
+      "endDate": "2020-10",
+      "highlights": [
+        "Designed a MadCap Flare template integrated with TeamCity and Jira, enabling one-click generation of fully formatted Word/PDF documents",
+        "Produced modular installation guides, configuration manuals, user guides, online help, and release notes for PLC, SCADA, DCS, and HMI industrial automation products",
+        "Managed documentation release cycles, peer reviews, and substantive editing while collaborating with PLM, R&D, Test, DevOps, and Product Management teams",
+        "Proposed automation that highlighted prohibited terminology directly within PDF documents, reducing manual review effort"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Visveswaraya Technological University, Belgaum",
+      "studyType": "Bachelor of Engineering",
+      "area": "Instrumentation Technology",
+      "endDate": "2010"
+    },
+    {
+      "institution": "Technocrat Automation Solutions, Chennai",
+      "studyType": "Post Graduate Diploma",
+      "area": "Industrial Automation",
+      "endDate": "2008"
+    }
+  ],
+  "skills": [
+    {
+      "name": "XML & Structured Authoring",
+      "keywords": ["XML", "DITA", "Oxygen XML Author", "Arbortext", "Structured Authoring", "Modular Content", "Single-Sourcing"]
+    },
+    {
+      "name": "Authoring & CMS",
+      "keywords": ["MadCap Flare", "Adobe FrameMaker", "RoboHelp", "MindTouch", "Content Management Systems"]
+    },
+    {
+      "name": "Agile / DevOps / Collaboration",
+      "keywords": ["Jira", "Confluence", "GitHub", "TortoiseSVN", "Agile/Scrum", "Peer Reviews"]
+    },
+    {
+      "name": "Graphics & Multimedia",
+      "keywords": ["Snagit", "Microsoft Visio", "Adobe Photoshop", "VSDC Video Editor"]
+    },
+    {
+      "name": "Programming & Markup",
+      "keywords": ["Java", "C", "C++", "Python", "HTML", "CSS", "SQL", "Database"]
+    },
+    {
+      "name": "AI-Assisted Documentation",
+      "keywords": ["Microsoft Copilot", "Large Language Models (LLMs)", "Retrieval-Augmented Generation (RAG)"]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Java Certification",
+      "issuer": "Cluster Software Solutions, Bangalore",
+      "date": "2011"
+    },
+    {
+      "name": "Technical Writing Certification: Creating API Documentation"
+    }
+  ]
+}
